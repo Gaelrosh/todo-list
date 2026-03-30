@@ -38,3 +38,31 @@ Your mission is to develop a basic To-Do List web application. You have the flex
 
 1. Ensure responsive design, so the web application is usable on both desktop and mobile devices.
 2. Add animations or transitions to enhance the user experience.
+
+
+
+---
+## How to Run
+
+1. Open the project folder  
+2. Go to the `src` folder  
+3. Open `index.html` in your browser  
+
+OR use Live Server in VS Code.
+
+---
+
+## Features
+
+- Add, edit, and delete tasks  
+- Mark tasks as completed or pending  
+- Set task priority (high, medium, low)  
+- Tasks are saved using localStorage  
+- Responsive design for different screen sizes  
+
+---
+
+## Notes
+
+- This project is built using plain HTML, CSS and JavaScript without any frameworks.
+- All source code is located inside the `src` folder as required.
