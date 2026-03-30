@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="todo-container">
+        <header class="app-header">
+          <h1>To-Do List</h1>
+          <p class="subtitle">
+            Organize your tasks by priority and completion status.
+          </p>
+        </header>
+
+        <!--
+          Task form:
+          Users can enter a title, description, and priority level.
+          JavaScript will handle the submit event and add the task to the list.
+        -->
+        <section class="form-section">
+          <h2>Add New Task</h2>
+
+          <form id="todo-form" class="todo-form">
+            <div class="form-group">
+              <label for="title">Task Title</label>
+              <input
+                type="text"
+                id="title"
+                name="title"
+                placeholder="Enter task title"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="description">Description</label>
+              <textarea
+                id="description"
+                name="description"
+                rows="4"
+                placeholder="Enter task description"
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="priority">Priority</label>
+              <select id="priority" name="priority" required>
+                <option value="">Select priority</option>
+                <option value="high">High</option>
+                <option value="medium">Medium</option>
+                <option value="low">Low</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Add Task</button>
+          </form>
+        </section>
+
+        <section class="list-section">
+          <div class="list-header">
+            <h2>My Tasks</h2>
+            <p id="task-count">0 tasks</p>
+          </div>
+
+          <div id="empty-state" class="empty-state">
+            No tasks added yet. Start by creating one above.
+          </div>
+
+          <div id="task-list" class="task-list">
+           
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
